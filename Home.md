@@ -1,7 +1,7 @@
 Welcome to the srip2019-batch1 wiki!
 Student Name: Sulam Ritu
 
-Mentor Name : Paryul Jain , Mrs . Pawan
+Mentor Name : Paryul Jain ,  Pawan
 
 Week of Internship : 1
 
